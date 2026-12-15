@@ -151,7 +151,8 @@ public class SATEncoding {
 
     /**
      * Builds the plan from a model of the formula.
-     * Use plan.add(timeStep, action) to add an action to the plan.
+      * Use plan.add(plan.size(), action) to add an action at the end of the plan
+     * (the actions must be added in the order of the time steps).
      *
      * @param model    the model returned by the SAT solver.
      * @param sizePlan the maximum size of the plan.
