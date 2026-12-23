@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../SAT-Planner-"
+		},
+		{
+			"name": "pddl_sat_planner",
+			"path": "../../../../../.."
+		}
+	],
+	"settings": {}
+}
