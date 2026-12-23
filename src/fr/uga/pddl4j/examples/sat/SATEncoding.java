@@ -306,7 +306,7 @@ public class SATEncoding {
             }
         }
 
-        System.out.println("Decoded actions: " + plan.size());
+       //For debugging: System.out.println("Decoded actions: " + plan.size());
         return plan;
     }   
     /**
